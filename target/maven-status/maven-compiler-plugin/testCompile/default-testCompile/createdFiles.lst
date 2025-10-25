@@ -1,0 +1,5 @@
+com\CRM\Pages\HomePage.class
+com\CRM\Utility\BaseClass.class
+com\CRM\Pages\LoginPage.class
+com\CRM\TestCases\HomePageTestcases.class
+com\CRM\TestCases\LoginPageTestcases.class
